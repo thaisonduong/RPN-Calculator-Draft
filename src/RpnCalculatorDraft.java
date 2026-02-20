@@ -11,7 +11,7 @@ public class RpnCalculatorDraft {
 
         Stack<Double> stack = new ArrayStack<>(100);
 
-        String[] tokens = expr.split("\\s+");
+        String[] tokens = expr.trim().split(" ");
 
         for (int i = 0; i < tokens.length; i++) {
 
